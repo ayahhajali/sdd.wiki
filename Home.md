@@ -26,7 +26,7 @@ a system that contains information about the courses that students take in each 
 after getting the email verification that contains each student's email and password login to the website to access information 
 
 
-![](https://github.com/ayahhajali/sdd/blob/main/111.PNG)
+![](https://github.com/ayahhajali/sdd/blob/main/222222222222222.PNG)
 
 
 

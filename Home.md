@@ -30,8 +30,10 @@ a system that contains information about the courses that students take in each 
 
 ### view the contents of the course
 
+![](https://github.com/ayahhajali/sdd/blob/main/33.PNG)
 
 ###submit assignments and attend exams
+
 
 ## Reference 
 

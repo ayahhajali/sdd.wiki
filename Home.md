@@ -1,7 +1,17 @@
 # EduGate System  
 
 
-## What is EduGate 
+
+
+
+## table of contents 
+1. [What is EduGate ](#Heading-1)
+1. [ how to login to the website](#Heading-1)
+2. [ how to access the courses and view the contents of the course](#Heading-1)
+3. [ how to submit assignments and attend exams](#Heading-1)
+
+
+ ## What is EduGate 
 
 a system that contains information about the courses that students take in each semester 
 
@@ -9,20 +19,11 @@ a system that contains information about the courses that students take in each 
 
 
 
-## table of contents 
-
-1. [ how to login to the website](#Heading-1)
-2. [ how to access the courses and view the contents of the course](#Heading-1)
-3. [ how to submit assignments and attend exams](#Heading-1)
-
-
- 
-
 
 
 ###  how to login to the website
 
-after getting the email verification that contains each student's email and password login to the website
+after getting the email verification that contains each student's email and password login to the website to access information 
 
 
 ![](https://github.com/ayahhajali/sdd/blob/main/111.PNG)
@@ -30,6 +31,8 @@ after getting the email verification that contains each student's email and pass
 
 
 ### how to  access the courses and view the contents of the course
+   
+1. by clicking the course name 
 
 
 ![](https://github.com/ayahhajali/sdd/blob/main/22.PNG)

@@ -28,7 +28,8 @@ a system that contains information about the courses that students take in each 
 ![](https://github.com/ayahhajali/sdd/blob/main/22.PNG)
 
 
-###submit assignments and attend exams
+### submit assignments and attend exams
+
 ![](https://github.com/ayahhajali/sdd/blob/main/44.PNG)
 
 ## Reference 

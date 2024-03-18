@@ -11,15 +11,16 @@ a system that contains information about the courses that students take in each 
 
 ## table of contents 
 
-1. getting the email verification that contains each student's email and password
-2. login to the website
-3. access the courses and view the contents of the course
-4. submit assignments and attend exams
+1. login to the website
+2. access the courses and view the contents of the course
+3. submit assignments and attend exams
 
 ### getting the email verification that contains each student's email and password
  
 
 ### login to the website
+
+after getting the email verification that contains each student's email and password login to the website
 
 ![](https://github.com/ayahhajali/sdd/blob/main/111.PNG)
 

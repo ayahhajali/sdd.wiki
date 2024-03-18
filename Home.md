@@ -8,7 +8,7 @@
 1. [What is EduGate ](#Heading-1)
 1. [ how to login to the website](#Heading-1)
 2. [ how to access the courses and view the contents of the course](#Heading-1)
-3. [ how to submit assignments and attend exams](#Heading-1)
+3. [ how to submit assignments ](#Heading-1)
 
 
  ## What is EduGate 
@@ -46,11 +46,17 @@ after getting the email verification that contains each student's email and pass
 
 
 
-### how to submit assignments and attend exams
-
+### how to submit assignments
+1. click the "add a submission " button  
 
 ![](https://github.com/ayahhajali/sdd/blob/main/44%20(1).png)
 
+2. upload the file 
+
+
+3. press "save changes"
+
+4. you can always edit your submission by pressing "edit submission" or remove the submission by pressing "remove submission"
 
 
 ## Reference 

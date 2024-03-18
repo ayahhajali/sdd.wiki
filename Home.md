@@ -49,7 +49,7 @@ after getting the email verification that contains each student's email and pass
 ### how to submit assignments and attend exams
 
 
-![](https://github.com/ayahhajali/sdd/blob/main/44.PNG)
+![](https://github.com/ayahhajali/sdd/blob/main/44%20(1).png)
 
 
 

@@ -35,6 +35,12 @@ after getting the email verification that contains each student's email and pass
 1. by clicking the course name 
 
 
+![](https://github.com/ayahhajali/sdd/blob/main/Capture1111111111.PNG)
+
+
+
+2. scroll through the contents
+
 ![](https://github.com/ayahhajali/sdd/blob/main/22.PNG)
 
 

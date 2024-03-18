@@ -15,7 +15,7 @@ a system that contains information about the courses that students take in each 
 2. access the courses and view the contents of the course
 3. submit assignments and attend exams
 
-### getting the email verification that contains each student's email and password
+
  
 
 ### login to the website

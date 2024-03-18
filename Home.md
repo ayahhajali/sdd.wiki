@@ -1,11 +1,14 @@
 # EduGate System  
 
 
-## Overview
+## What is EduGate 
 
 a system that contains information about the courses that students take in each semester 
 
-## Instructions
+
+
+
+## tasks
 
 1. after getting the email verification that contains each student's email and password
 2. login to the website
